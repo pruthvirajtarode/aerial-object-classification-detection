@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.zip
+*.mp4
+*.jpg
+*.png
+*.dll
+*.pyd
